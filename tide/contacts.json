@@ -1,0 +1,62 @@
+{
+  "boot_separation_local": {
+    "n": 195,
+    "min": 84.0,
+    "max": 84.0,
+    "allowed": [
+      83.98,
+      84.02
+    ],
+    "passed": true
+  },
+  "speaker_eye_height_px": {
+    "n": 1506,
+    "min": 579.887,
+    "max": 1037.244,
+    "allowed": [
+      300,
+      1190
+    ],
+    "passed": true
+  },
+  "speaker_eye_center_px": {
+    "n": 1506,
+    "min": 233.005,
+    "max": 806.374,
+    "allowed": [
+      145,
+      938
+    ],
+    "passed": true
+  },
+  "note_grip_local": {
+    "n": 51,
+    "min": 80.0,
+    "max": 80.0,
+    "allowed": [
+      79.97,
+      80.03
+    ],
+    "passed": true
+  },
+  "phone_grip_local": {
+    "n": 1697,
+    "min": 41.182,
+    "max": 41.183,
+    "allowed": [
+      41.15,
+      41.22
+    ],
+    "passed": true
+  },
+  "wheel_fin_local": {
+    "n": 1164,
+    "min": 125.865,
+    "max": 127.758,
+    "allowed": [
+      125,
+      129
+    ],
+    "passed": true
+  }
+}

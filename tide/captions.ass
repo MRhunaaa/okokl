@@ -1,0 +1,55 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Speech,DejaVu Sans,83,&H00FFFFFF,&H00FFFFFF,&H001B1016,&H7406000A,-1,0,0,0,100,100,-1,0,1,7,4,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.86,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}In this {\1c&H57E3FF&}town…{\1c&HFFFFFF&}
+Dialogue: 0,0:00:00.86,0:00:02.00,Speech,,0,0,0,,{\pos(508,1450)\fs83\fscx94\fscy94\t(0,70,\fscx100\fscy100)}the {\1c&H57E3FF&}fish{\1c&HFFFFFF&} go fishing.
+Dialogue: 0,0:00:02.11,0:00:03.33,Speech,,0,0,0,,{\pos(508,1450)\fs84\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Oh! {\1c&H57E3FF&}Twenty{\1c&HFFFFFF&} bucks.
+Dialogue: 0,0:00:04.01,0:00:04.96,Speech,,0,0,0,,{\pos(508,1514)\fs86\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Dad! You got {\1c&H57E3FF&}one!{\1c&HFFFFFF&}
+Dialogue: 0,0:00:05.06,0:00:05.63,Speech,,0,0,0,,{\pos(508,1514)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}{\1c&H57E3FF&}Easy.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:05.63,0:00:06.83,Speech,,0,0,0,,{\pos(508,1514)\fs64\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Let him {\1c&H57E3FF&}tire{\1c&HFFFFFF&} himself out.
+Dialogue: 0,0:00:07.01,0:00:07.96,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}I’m {\1c&H57E3FF&}tired.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:08.11,0:00:09.18,Speech,,0,0,0,,{\pos(508,1298)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Two hundred
+Dialogue: 0,0:00:09.18,0:00:10.00,Speech,,0,0,0,,{\pos(508,1298)\fs87\fscx94\fscy94\t(0,70,\fscx100\fscy100)}and {\1c&H57E3FF&}forty{\1c&HFFFFFF&} pounds.
+Dialogue: 0,0:00:10.06,0:00:11.11,Speech,,0,0,0,,{\pos(508,1514)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}One {\1c&H57E3FF&}eighty-five.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:11.23,0:00:11.93,Speech,,0,0,0,,{\pos(508,1298)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}They {\1c&H57E3FF&}lie{\1c&HFFFFFF&}
+Dialogue: 0,0:00:11.93,0:00:12.71,Speech,,0,0,0,,{\pos(508,1298)\fs73\fscx94\fscy94\t(0,70,\fscx100\fscy100)}when they’re {\1c&H57E3FF&}scared.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:15.16,0:00:15.88,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}{\1c&H57E3FF&}Frank?{\1c&HFFFFFF&}
+Dialogue: 0,0:00:16.03,0:00:16.63,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Why are {\1c&H57E3FF&}you{\1c&HFFFFFF&}
+Dialogue: 0,0:00:16.63,0:00:17.46,Speech,,0,0,0,,{\pos(508,1450)\fs93\fscx94\fscy94\t(0,70,\fscx100\fscy100)}on a {\1c&H57E3FF&}dating{\1c&HFFFFFF&} app?
+Dialogue: 0,0:00:17.65,0:00:18.08,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}What?
+Dialogue: 0,0:00:18.08,0:00:18.58,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}I’m {\1c&H57E3FF&}not{\1c&HFFFFFF&} on
+Dialogue: 0,0:00:18.58,0:00:19.26,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}a dating app.
+Dialogue: 0,0:00:19.43,0:00:20.16,Speech,,0,0,0,,{\pos(508,182)\fs87\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Then who the {\1c&H57E3FF&}hell{\1c&HFFFFFF&}
+Dialogue: 0,0:00:20.16,0:00:20.86,Speech,,0,0,0,,{\pos(508,182)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}is {\1c&H57E3FF&}this?{\1c&HFFFFFF&}
+Dialogue: 0,0:00:21.03,0:00:22.28,Speech,,0,0,0,,{\pos(508,1450)\fs86\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Oh, that’s {\1c&H57E3FF&}Dennis.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:22.46,0:00:23.26,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}{\1c&H57E3FF&}Dennis.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:23.45,0:00:24.21,Speech,,0,0,0,,{\pos(508,1450)\fs93\fscx94\fscy94\t(0,70,\fscx100\fscy100)}He {\1c&H57E3FF&}picked{\1c&HFFFFFF&} me up
+Dialogue: 0,0:00:24.21,0:00:25.11,Speech,,0,0,0,,{\pos(508,1450)\fs91\fscx94\fscy94\t(0,70,\fscx100\fscy100)}down at the {\1c&H57E3FF&}pier.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:25.26,0:00:25.86,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}{\1c&H57E3FF&}And?{\1c&HFFFFFF&}
+Dialogue: 0,0:00:26.00,0:00:27.31,Speech,,0,0,0,,{\pos(508,1450)\fs66\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Gave me {\1c&H57E3FF&}twenty{\1c&HFFFFFF&} bucks.
+Dialogue: 0,0:00:27.70,0:00:28.51,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}We {\1c&H57E3FF&}kissed.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:29.43,0:00:30.26,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}I should’ve {\1c&H57E3FF&}led{\1c&HFFFFFF&}
+Dialogue: 0,0:00:30.26,0:00:31.13,Speech,,0,0,0,,{\pos(508,1450)\fs95\fscx94\fscy94\t(0,70,\fscx100\fscy100)}with the {\1c&H57E3FF&}fishing.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:31.31,0:00:32.01,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Wait a {\1c&H57E3FF&}minute.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:32.01,0:00:32.58,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Why are {\1c&H57E3FF&}you{\1c&HFFFFFF&}
+Dialogue: 0,0:00:32.58,0:00:33.33,Speech,,0,0,0,,{\pos(508,1450)\fs93\fscx94\fscy94\t(0,70,\fscx100\fscy100)}on a dating app?
+Dialogue: 0,0:00:33.55,0:00:34.06,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}I’m {\1c&H57E3FF&}not.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:34.06,0:00:35.16,Speech,,0,0,0,,{\pos(508,1450)\fs63\fscx94\fscy94\t(0,70,\fscx100\fscy100)}My {\1c&H57E3FF&}mother{\1c&HFFFFFF&} sent me this.
+Dialogue: 0,0:00:35.41,0:00:36.11,Speech,,0,0,0,,{\pos(508,1404)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Mom, are you
+Dialogue: 0,0:00:36.11,0:00:36.55,Speech,,0,0,0,,{\pos(508,1404)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}on a {\1c&H57E3FF&}date{\1c&HFFFFFF&}
+Dialogue: 0,0:00:36.55,0:00:37.15,Speech,,0,0,0,,{\pos(508,1404)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}with a {\1c&H57E3FF&}fish?{\1c&HFFFFFF&}
+Dialogue: 0,0:00:37.31,0:00:38.03,Speech,,0,0,0,,{\pos(508,1404)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}{\1c&H57E3FF&}Linda.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:38.03,0:00:39.46,Speech,,0,0,0,,{\pos(508,1404)\fs89\fscx94\fscy94\t(0,70,\fscx100\fscy100)}I’m {\1c&H57E3FF&}seventy-nine.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:39.55,0:00:41.06,Speech,,0,0,0,,{\pos(508,1450)\fs96\fscx94\fscy94\t(0,70,\fscx100\fscy100)}He owns a {\1c&H57E3FF&}boat.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:41.21,0:00:42.26,Speech,,0,0,0,,{\pos(508,1450)\fs92\fscx94\fscy94\t(0,70,\fscx100\fscy100)}And he can {\1c&H57E3FF&}drive{\1c&HFFFFFF&}
+Dialogue: 0,0:00:42.26,0:00:43.23,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}at {\1c&H57E3FF&}night.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:43.31,0:00:44.90,Speech,,0,0,0,,{\pos(508,1450)\fs76\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Seat belt, {\1c&H57E3FF&}gorgeous.{\1c&HFFFFFF&}
