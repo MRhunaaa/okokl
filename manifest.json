@@ -154,13 +154,6 @@
       "archives/Easy-source.zip"
     ]
   },
-  "cover-4K.png": {
-    "bytes": 4268147,
-    "sha256": "4b49d9665d7fa4ce3a1a8c884e7bfbab872ae3280cfde45e16561ad48f9f4362",
-    "files": [
-      "archives/Saltwick-4K.png"
-    ]
-  },
   "On-the-Meter.m4a": {
     "bytes": 948087,
     "sha256": "48bbd63f08e79879120d62cc35201d2470741f7b4a4bec41f4c990cbccf552fc",
@@ -219,6 +212,20 @@
       "masters/Saltwick-Clean.mp4.part02",
       "masters/Saltwick-Clean.mp4.part03",
       "masters/Saltwick-Clean.mp4.part04"
+    ]
+  },
+  "Easy-4K.png": {
+    "bytes": 5347624,
+    "sha256": "0c67bbf5cef3e05ef769b7c156b684e626cf4f9df5e787f983589298a74aa06a",
+    "files": [
+      "archives/Easy-4K.png"
+    ]
+  },
+  "Saltwick-4K.png": {
+    "bytes": 4268147,
+    "sha256": "4b49d9665d7fa4ce3a1a8c884e7bfbab872ae3280cfde45e16561ad48f9f4362",
+    "files": [
+      "archives/Saltwick-4K.png"
     ]
   }
 }
