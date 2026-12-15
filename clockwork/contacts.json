@@ -1,0 +1,72 @@
+{
+  "bow_grip": {
+    "samples": 791,
+    "low": 0.0,
+    "high": 0.0,
+    "bounds": [
+      0,
+      0.01
+    ],
+    "passed": true
+  },
+  "finger_clearance": {
+    "samples": 791,
+    "low": 2.0024,
+    "high": 3.2767,
+    "bounds": [
+      1,
+      6
+    ],
+    "passed": true
+  },
+  "chopsticks": {
+    "samples": 1428,
+    "low": 0.0,
+    "high": 0.0,
+    "bounds": [
+      0,
+      0.01
+    ],
+    "passed": true
+  },
+  "case_offset": {
+    "samples": 149,
+    "low": 5.831,
+    "high": 5.831,
+    "bounds": [
+      5.7,
+      6.0
+    ],
+    "passed": true
+  },
+  "band_error": {
+    "samples": 91,
+    "low": -0.0,
+    "high": 0.0,
+    "bounds": [
+      0,
+      0.01
+    ],
+    "passed": true
+  },
+  "handset": {
+    "samples": 1296,
+    "low": 0.0,
+    "high": 0.0,
+    "bounds": [
+      0,
+      0.01
+    ],
+    "passed": true
+  },
+  "pizza": {
+    "samples": 120,
+    "low": 0.0,
+    "high": 0.0,
+    "bounds": [
+      0,
+      0.01
+    ],
+    "passed": true
+  }
+}

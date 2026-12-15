@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Speech,DejaVu Sans,83,&H00FFFFFF,&H00FFFFFF,&H001B1016,&H7406000A,-1,0,0,0,100,100,-1,0,1,7,4,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.81,Speech,,0,0,0,,{\pos(508,1380)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}In this {\1c&H57E3FF&}town…{\1c&HFFFFFF&}
+Dialogue: 0,0:00:00.81,0:00:01.91,Speech,,0,0,0,,{\pos(508,1380)\fs84\fscx94\fscy94\t(0,70,\fscx100\fscy100)}you can {\1c&H57E3FF&}hire{\1c&HFFFFFF&} a guy
+Dialogue: 0,0:00:01.91,0:00:03.23,Speech,,0,0,0,,{\pos(508,1380)\fs64\fscx94\fscy94\t(0,70,\fscx100\fscy100)}to {\1c&H57E3FF&}dump{\1c&HFFFFFF&} your girlfriend.
+Dialogue: 0,0:00:03.48,0:00:04.85,Speech,,0,0,0,,{\pos(508,1510)\fs70\fscx94\fscy94\t(0,70,\fscx100\fscy100)}{\1c&H57E3FF&}Twenty{\1c&HFFFFFF&} bucks an hour.
+Dialogue: 0,0:00:04.93,0:00:05.53,Speech,,0,0,0,,{\pos(624,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Fine. Just…
+Dialogue: 0,0:00:05.53,0:00:06.56,Speech,,0,0,0,,{\pos(624,1450)\fs68\fscx94\fscy94\t(0,70,\fscx100\fscy100)}let her down {\1c&H57E3FF&}easy.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:06.68,0:00:07.41,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Got it.
+Dialogue: 0,0:00:07.61,0:00:08.18,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}{\1c&H57E3FF&}Emma?{\1c&HFFFFFF&}
+Dialogue: 0,0:00:08.18,0:00:08.95,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Ben sent me.
+Dialogue: 0,0:00:09.01,0:00:10.06,Speech,,0,0,0,,{\pos(508,1450)\fs59\fscx94\fscy94\t(0,70,\fscx100\fscy100)}He’s {\1c&H57E3FF&}breaking{\1c&HFFFFFF&} up with me,
+Dialogue: 0,0:00:10.06,0:00:10.66,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}isn’t he?
+Dialogue: 0,0:00:10.73,0:00:11.45,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}{\1c&H57E3FF&}Yeah.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:11.55,0:00:12.18,Speech,,0,0,0,,{\pos(508,1450)\fs81\fscx94\fscy94\t(0,70,\fscx100\fscy100)}He couldn’t tell me
+Dialogue: 0,0:00:12.18,0:00:12.91,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}{\1c&H57E3FF&}himself?{\1c&HFFFFFF&}
+Dialogue: 0,0:00:12.98,0:00:13.85,Speech,,0,0,0,,{\pos(508,1450)\fs89\fscx94\fscy94\t(0,70,\fscx100\fscy100)}He made me take
+Dialogue: 0,0:00:13.85,0:00:14.63,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}the {\1c&H57E3FF&}bus.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:14.93,0:00:15.80,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}You {\1c&H57E3FF&}hungry?{\1c&HFFFFFF&}
+Dialogue: 0,0:00:15.95,0:00:16.83,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}I could {\1c&H57E3FF&}eat.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:19.55,0:00:20.08,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Emma…
+Dialogue: 0,0:00:20.08,0:00:21.13,Speech,,0,0,0,,{\pos(508,1450)\fs80\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Will you {\1c&H57E3FF&}marry{\1c&HFFFFFF&} me?
+Dialogue: 0,0:00:21.31,0:00:22.13,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}{\1c&H57E3FF&}Yes!{\1c&HFFFFFF&}
+Dialogue: 0,0:00:23.60,0:00:24.21,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Hello?
+Dialogue: 0,0:00:24.31,0:00:25.28,Speech,,0,0,0,,{\pos(374,1450)\fs70\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Good news, Ben.
+Dialogue: 0,0:00:25.28,0:00:26.13,Speech,,0,0,0,,{\pos(374,1450)\fs85\fscx94\fscy94\t(0,70,\fscx100\fscy100)}You’re {\1c&H57E3FF&}single.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:26.16,0:00:27.01,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Who is this?
+Dialogue: 0,0:00:27.03,0:00:27.91,Speech,,0,0,0,,{\pos(374,1450)\fs64\fscx94\fscy94\t(0,70,\fscx100\fscy100)}The guy you {\1c&H57E3FF&}hired{\1c&HFFFFFF&}
+Dialogue: 0,0:00:27.91,0:00:29.23,Speech,,0,0,0,,{\pos(374,1450)\fs84\fscx94\fscy94\t(0,70,\fscx100\fscy100)}to break up\Nwith Emma.
+Dialogue: 0,0:00:29.35,0:00:29.78,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}That was
+Dialogue: 0,0:00:29.78,0:00:30.63,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}{\1c&H57E3FF&}six{\1c&HFFFFFF&} years ago!
+Dialogue: 0,0:00:30.68,0:00:31.86,Speech,,0,0,0,,{\pos(374,1450)\fs83\fscx94\fscy94\t(0,70,\fscx100\fscy100)}You said {\1c&H57E3FF&}easy.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:31.98,0:00:32.53,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}And you’re sure
+Dialogue: 0,0:00:32.53,0:00:33.21,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}she’s {\1c&H57E3FF&}over{\1c&HFFFFFF&} me?
+Dialogue: 0,0:00:33.30,0:00:34.08,Speech,,0,0,0,,{\pos(374,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Hang on.
+Dialogue: 0,0:00:34.16,0:00:34.71,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Honey?
+Dialogue: 0,0:00:34.71,0:00:35.48,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}You still think
+Dialogue: 0,0:00:35.48,0:00:36.03,Speech,,0,0,0,,{\pos(508,1450)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}about {\1c&H57E3FF&}Ben?{\1c&HFFFFFF&}
+Dialogue: 0,0:00:36.10,0:00:37.33,Speech,,0,0,0,,{\pos(508,1450)\fs74\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Who the {\1c&H57E3FF&}fuck{\1c&HFFFFFF&} is Ben?
+Dialogue: 0,0:00:37.53,0:00:38.58,Speech,,0,0,0,,{\pos(374,1450)\fs62\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Yeah, you’re {\1c&H57E3FF&}good.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:38.71,0:00:39.16,Speech,,0,0,0,,{\pos(508,1488)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Wait.
+Dialogue: 0,0:00:39.16,0:00:39.68,Speech,,0,0,0,,{\pos(508,1488)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Are you {\1c&H57E3FF&}still{\1c&HFFFFFF&}
+Dialogue: 0,0:00:39.68,0:00:40.41,Speech,,0,0,0,,{\pos(508,1488)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}on the {\1c&H57E3FF&}clock?{\1c&HFFFFFF&}
+Dialogue: 0,0:00:40.56,0:00:41.08,Speech,,0,0,0,,{\pos(508,1488)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Daddy?
+Dialogue: 0,0:00:41.08,0:00:41.81,Speech,,0,0,0,,{\pos(508,1488)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}Who’s {\1c&H57E3FF&}that?{\1c&HFFFFFF&}
+Dialogue: 0,0:00:41.96,0:00:42.75,Speech,,0,0,0,,{\pos(508,1488)\fs97\fscx94\fscy94\t(0,70,\fscx100\fscy100)}That’s the {\1c&H57E3FF&}man{\1c&HFFFFFF&}
+Dialogue: 0,0:00:42.75,0:00:43.56,Speech,,0,0,0,,{\pos(508,1488)\fs86\fscx94\fscy94\t(0,70,\fscx100\fscy100)}who’s putting you
+Dialogue: 0,0:00:43.56,0:00:44.48,Speech,,0,0,0,,{\pos(508,1488)\fs94\fscx94\fscy94\t(0,70,\fscx100\fscy100)}through {\1c&H57E3FF&}college.{\1c&HFFFFFF&}

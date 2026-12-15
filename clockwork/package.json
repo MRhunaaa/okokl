@@ -1,0 +1,7 @@
+{
+  "name":"clockwork-breakup",
+  "version":"1.0.0",
+  "private":true,
+  "scripts":{"still":"node runner.cjs still","render":"python build.py","review":"python review.py"},
+  "dependencies":{"@napi-rs/canvas":"0.1.100"}
+}
