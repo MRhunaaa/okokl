@@ -1,0 +1,9 @@
+# Prompt siap tempel untuk Opus atau model coding lain
+
+## Render ulang film yang sama
+
+Buka repo MRhunaaa/okokl. Baca CLAUDE.md dan docs/PRODUCTION.md. Targetku adalah Idlewick versi 45 detik di sky/. Mulai dengan memverifikasi arsip melalui python studio.py verify. Ambil master dengan python studio.py restore sky untuk pembanding. Jalankan pipeline dari kode di salinan kerja yang bersih sampai kedua MP4 baru selesai. Pertahankan semua suara WAV, seed, kamera, desain, durasi, dan pengaturan ekspor. Jangan memasukkan gambar atau video referensi ke renderer. Jalankan test_render.py, review.py, audit.py, dan python studio.py compare sky. Periksa hasil visual dan audio. Laporkan SHA-256 kedua MP4 baru beserta selisih yang benar-benar terukur. Kalau berbeda, telusuri sumbernya dan laporkan dengan jujur. Serahkan versi bersubtitel, versi bersih, dan SRT.
+
+## Membuat satu episode baru dari referensi baru
+
+Gunakan sky/ sebagai standar detail dan buat direktori episode terpisah. Analisis referensi yang aku berikan dengan FFprobe dan FFmpeg. Ukur posisi, skala, arah pandang, kontak tangan dan benda, pose, perubahan ekspresi, jeda, gerak kamera, dan batas adegan. Buat timeline baru. Untuk gaya ceritanya, mulai “In this town...”, perkenalkan satu aturan absurd, bangun konsekuensinya lewat tindakan, dan bayar kembali lelucon pembuka di akhir. Gunakan dialog Inggris yang wajar. Pertahankan tekstur buatan kode, pencahayaan lokal, detail busana dan pemisahan latar. Gunakan data referensi untuk pengukuran saja. Render 45 detik penuh, vertikal 1080 × 1920, 30 fps, 1.350 frame. Periksa seluruh video, perbaiki pose atau timing yang janggal, lalu render ulang. Serahkan MP4 bersih dan bersubtitel, audio, SRT, kode, lima judul, deskripsi, dan laporan pemeriksaan. Jangan menimpa master episode sebelumnya.
