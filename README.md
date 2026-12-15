@@ -1,8 +1,18 @@
 # Idlewick Animation Studio
 
-Enam proyek kartun dan ilustrasi yang dibuat melalui kode. Dua film terbaru memakai format vertikal 1080 × 1920, 60 fps, 45 detik dengan dialog Inggris. Setiap proyek memuat kode, materi produksi dan cara menjalankannya.
+Tujuh proyek kartun dan ilustrasi yang dibuat melalui kode. Return Dad berdurasi 42 detik. Let Her Down Easy dan Catch & Release memakai format vertikal 1080 × 1920, 60 fps, 45 detik dengan dialog Inggris. Setiap proyek memuat kode, materi produksi dan cara menjalankannya.
 
 [**Prompt untuk AI**](docs/PROMPT-ID.md) · [**Panduan produksi**](docs/DIRECTING.md) · [**Cara menguji hasil**](docs/VERIFICATION.md) · [**Panduan model**](CLAUDE.md)
+
+[**RULES: kesalahan yang tidak boleh diulang**](RULES.md) · [Pemeriksa ide baru](novelty.py) · [Daftar yang sudah terpakai](catalog.json)
+
+## Return Dad
+
+![Scenes from Return Dad](returns/scenes-1.jpg)
+
+In this town, kids can return their parents. You just need the receipt.
+
+[YouTube](https://youtube.com/shorts/sDx3Ye42CW4) · [MP4 720p](returns/film/Return-Dad-preview.mp4) · [Kode dan instruksi](returns) · [Judul dan deskripsi](returns/upload.md)
 
 ## Let Her Down Easy
 

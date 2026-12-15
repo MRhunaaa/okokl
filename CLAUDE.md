@@ -1,5 +1,9 @@
 # Idlewick studio handoff for coding assistants
 
+## Read RULES.md first
+
+[RULES.md](RULES.md) is binding for every new video. It lists each mistake already made and the rule that replaces it. Every episode needs new characters, new locations and a new theme: write a brief like [brief.example.json](brief.example.json) and run `python novelty.py brief.json` until it passes, before drawing anything. When the owner points out a fault, fix that kind of fault in every shot and add the rule the same day. The newest production, and the best engine for human characters, is [returns](returns/README.md).
+
 ## Start with the requested result
 
 - **Get the delivered files.** Run `python studio.py restore clockwork` then `python studio.py inspect clockwork`. Substitute `tide` for Saltwick, `previews` for smaller Saltwick exports, `sky` for the 45-second 30 fps film, `short` for its 30-second predecessor or `trench` for the silent study. Use no selection for the full collection. Preserve the recorded hashes. A successful restore establishes identity with the existing files.

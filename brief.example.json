@@ -1,0 +1,12 @@
+{
+ "title": "Contoh format saja, jangan dibuat apa adanya",
+ "theme": "bad luck is delivered by mail and must be signed for",
+ "premise": "a postal worker keeps misdelivering a neighbour's curse and everyone gets the wrong disaster",
+ "characters": [
+  {"name": "Odile", "look": "tall, silver crew cut, orange raincape, huge satchel"},
+  {"name": "Mr. Pym", "look": "tiny, square jaw, checkered pyjamas, monobrow"}
+ ],
+ "places": ["steep stair street in the rain", "sorting depot inside a windmill"],
+ "props": ["ticking parcel", "signature board"],
+ "gags": ["piano follows its owner politely", "weather above one person only"]
+}

@@ -1,0 +1,22 @@
+[
+{"id":1,"text":"In this town, kids can return their parents."},
+{"id":2,"text":"You just need the receipt."},
+{"id":3,"text":"This is Max. He's seven. He is returning his dad."},
+{"id":4,"who":"clerk","text":"Reason for return?"},
+{"id":5,"who":"max","text":"He sings.","gap":0.12},
+{"id":6,"who":"dad","text":"LAAA LA LAAAA!","say":"Laaah, lah, laaaaah!"},
+{"id":7,"text":"At breakfast. With his mouth full."},
+{"id":8,"text":"So the clerk checks him for damage. Knees? Broken. Back? Also broken."},
+{"id":9,"who":"clerk","text":"What happened to the hair?"},
+{"id":10,"who":"max","text":"He came like that.","gap":0.2},
+{"id":11,"who":"clerk","text":"Store credit only."},
+{"id":12,"text":"So Max picks a new dad, from aisle four."},
+{"id":13,"text":"There's Gym Dad. Rich Dad. And Grill Dad, grill included."},
+{"id":14,"text":"Max takes Grill Dad home."},
+{"id":15,"text":"On Monday, he grills breakfast. On Tuesday, he grills the homework. On Wednesday, he grills the couch."},
+{"id":16,"text":"So Max runs back for his old dad."},
+{"id":17,"text":"And there he is. In the clearance bin. Ninety percent off."},
+{"id":18,"text":"Max pays four dollars, and Dad is so happy, he starts to sing.","gap":0.1},
+{"id":19,"who":"dad","text":"LAAA LA LAAAA!","say":"Laaah, lah, laaaaah!","gap":0.3},
+{"id":20,"who":"clerk","text":"Reason for return?"}
+]

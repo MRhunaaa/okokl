@@ -1,0 +1,9 @@
+{
+  "name": "return-dad",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": { "studio": "remotion studio shorts/return_dad/index.ts", "check": "python build.py check" },
+  "dependencies": { "@react-three/fiber": "8.17.10", "@remotion/bundler": "4.0.539", "@remotion/cli": "4.0.539", "@remotion/renderer": "4.0.539", "@remotion/three": "4.0.539", "react": "18.3.1", "react-dom": "18.3.1", "remotion": "4.0.539", "three": "0.169.0" },
+  "devDependencies": { "@types/node": "26.6.6", "@types/react": "19.3.0", "@types/three": "0.169.0", "esbuild": "0.28.1", "typescript": "7.0.2" }
+}
