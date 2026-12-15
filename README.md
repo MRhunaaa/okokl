@@ -4,6 +4,18 @@ An original comedy short, a 30-second earlier cut and the procedural illustratio
 
 ![Three frames from Idlewick](sky/cover.jpg)
 
+## Unduh video 45 detik
+
+Simpan [download.py](https://raw.githubusercontent.com/MRhunaaa/okokl/main/download.py) ke komputer. Jalankan salah satu perintah ini di folder yang berisi skrip tersebut. Cukup gunakan Python 3.10+ dan koneksi internet. Hasil unduhan yang sudah diverifikasi akan muncul di folder `restored/`.
+
+```sh
+python download.py captioned
+python download.py clean
+python download.py both
+```
+
+Untuk semua 20 berkas produksi tanpa kloning Git, gunakan `python download.py all`. Untuk kode lengkap dan panduan model, [unduh ZIP repositori](https://github.com/MRhunaaa/okokl/archive/refs/heads/main.zip).
+
 ## Mulai di sini
 
 **Uji render ulang berhasil.** Kedua MP4 45 detik identik hingga setiap byte dengan master di lingkungan produksi. [Lihat hasil dan SHA-256](docs/VERIFICATION.md).
