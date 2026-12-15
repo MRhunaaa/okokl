@@ -1,0 +1,13 @@
+{
+  "frames_with_text": 1060,
+  "cue_count": 38,
+  "max_words": 4,
+  "caption_timing_difference_frames": [],
+  "enclosing_box": [
+    72,
+    1349,
+    929,
+    1519
+  ],
+  "matching_aac_sha256": "7e30884179921c41fa9a190dcffdc916fb1dcda8b1bd2d77bff190ae79178fa5"
+}

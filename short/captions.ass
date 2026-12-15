@@ -1,0 +1,36 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Speech,DejaVu Sans,83,&H00FFFFFF,&H00FFFFFF,&H001B1016,&H7406000A,-1,0,0,0,100,100,-1,0,1,7,4,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.16,Speech,,0,0,0,,{\pos(502,1390)\fs89}In this {\1c&H4CDBFF&}town...{\1c&HFFFFFF&}
+Dialogue: 0,0:00:01.20,0:00:02.06,Speech,,0,0,0,,{\pos(502,1390)\fs89}if you {\1c&H4CDBFF&}complain{\1c&HFFFFFF&}
+Dialogue: 0,0:00:02.06,0:00:03.36,Speech,,0,0,0,,{\pos(502,1390)\fs72}about somebody’s {\1c&H4CDBFF&}job,{\1c&HFFFFFF&}
+Dialogue: 0,0:00:03.40,0:00:04.26,Speech,,0,0,0,,{\pos(502,1390)\fs89}it’s {\1c&H4CDBFF&}yours.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:04.33,0:00:05.56,Speech,,0,0,0,,{\pos(502,1390)\fs82}This coffee’s {\1c&H4CDBFF&}cold.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:06.26,0:00:07.10,Speech,,0,0,0,,{\pos(502,1390)\fs89}What {\1c&H4CDBFF&}dumbass{\1c&HFFFFFF&}
+Dialogue: 0,0:00:07.10,0:00:07.96,Speech,,0,0,0,,{\pos(502,1390)\fs89}runs this town?
+Dialogue: 0,0:00:08.36,0:00:09.66,Speech,,0,0,0,,{\pos(502,1390)\fs89}Oh, thank {\1c&H4CDBFF&}God.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:09.90,0:00:11.26,Speech,,0,0,0,,{\pos(502,1390)\fs89}{\1c&H4CDBFF&}Eleven{\1c&HFFFFFF&} years.
+Dialogue: 0,0:00:11.46,0:00:11.96,Speech,,0,0,0,,{\pos(502,1470)\fs89}Wait.
+Dialogue: 0,0:00:11.96,0:00:12.63,Speech,,0,0,0,,{\pos(502,1470)\fs89}So all I have
+Dialogue: 0,0:00:12.63,0:00:13.20,Speech,,0,0,0,,{\pos(502,1470)\fs89}to do is be
+Dialogue: 0,0:00:13.20,0:00:14.43,Speech,,0,0,0,,{\pos(502,1470)\fs82}a {\1c&H4CDBFF&}terrible{\1c&HFFFFFF&} mayor?
+Dialogue: 0,0:00:15.33,0:00:15.93,Speech,,0,0,0,,{\pos(502,1390)\fs89}Well?
+Dialogue: 0,0:00:16.13,0:00:16.83,Speech,,0,0,0,,{\pos(502,1390)\fs89}{\1c&H4CDBFF&}Best{\1c&HFFFFFF&} mayor
+Dialogue: 0,0:00:16.83,0:00:17.63,Speech,,0,0,0,,{\pos(502,1390)\fs89}we’ve ever had.
+Dialogue: 0,0:00:17.90,0:00:18.66,Speech,,0,0,0,,{\pos(502,1470)\fs89}Your {\1c&H4CDBFF&}house{\1c&HFFFFFF&}
+Dialogue: 0,0:00:18.66,0:00:19.40,Speech,,0,0,0,,{\pos(502,1470)\fs89}is on {\1c&H4CDBFF&}fire!{\1c&HFFFFFF&}
+Dialogue: 0,0:00:19.70,0:00:20.36,Speech,,0,0,0,,{\pos(502,1390)\fs89}I {\1c&H4CDBFF&}love{\1c&HFFFFFF&} the
+Dialogue: 0,0:00:20.36,0:00:21.40,Speech,,0,0,0,,{\pos(502,1390)\fs89}open {\1c&H4CDBFF&}floor{\1c&HFFFFFF&} plan.
+Dialogue: 0,0:00:21.70,0:00:23.10,Speech,,0,0,0,,{\pos(502,1390)\fs94}{\1c&H4CDBFF&}Four{\1c&HFFFFFF&} more years!
+Dialogue: 0,0:00:23.43,0:00:24.33,Speech,,0,0,0,,{\pos(502,1470)\fs89}Where the {\1c&H4CDBFF&}hell{\1c&HFFFFFF&}
+Dialogue: 0,0:00:24.33,0:00:25.43,Speech,,0,0,0,,{\pos(502,1470)\fs72}is the {\1c&H4CDBFF&}fire{\1c&HFFFFFF&} {\1c&H4CDBFF&}department?!{\1c&HFFFFFF&}
+Dialogue: 0,0:00:26.46,0:00:27.36,Speech,,0,0,0,,{\pos(502,1390)\fs94}Oh, {\1c&H4CDBFF&}shit.{\1c&HFFFFFF&}
