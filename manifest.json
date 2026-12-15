@@ -146,5 +146,79 @@
     "files": [
       "references/hook_720.mp4"
     ]
+  },
+  "Easy-source.zip": {
+    "bytes": 16108813,
+    "sha256": "b069f4d0cfb1ad11a0f3d5bbf2c376b3bb3a4cc427cf06b6ed6c73bfef3863db",
+    "files": [
+      "archives/Easy-source.zip"
+    ]
+  },
+  "cover-4K.png": {
+    "bytes": 4268147,
+    "sha256": "4b49d9665d7fa4ce3a1a8c884e7bfbab872ae3280cfde45e16561ad48f9f4362",
+    "files": [
+      "archives/Saltwick-4K.png"
+    ]
+  },
+  "On-the-Meter.m4a": {
+    "bytes": 948087,
+    "sha256": "48bbd63f08e79879120d62cc35201d2470741f7b4a4bec41f4c990cbccf552fc",
+    "files": [
+      "archives/On-the-Meter.m4a"
+    ]
+  },
+  "Easy.mp4": {
+    "bytes": 39232217,
+    "sha256": "7b15af35b394dcd1af77967a06bd7fdd57b5328542d93f50ade1f7eb163877cf",
+    "files": [
+      "masters/Easy.mp4"
+    ]
+  },
+  "Easy-Clean.mp4": {
+    "bytes": 44433175,
+    "sha256": "2edb6f4fcafe7e53585010da84171b2b9b9ebb967a51c7bf62cd20f3bea4f315",
+    "files": [
+      "masters/Easy-Clean.mp4"
+    ]
+  },
+  "Saltwick-source.zip": {
+    "bytes": 7940147,
+    "sha256": "64fe96d758b139d14aadc7b32a6fa8bb8a83583057c0be34ad2395f6c9108494",
+    "files": [
+      "archives/Saltwick-source.zip"
+    ]
+  },
+  "Saltwick-Preview.mp4": {
+    "bytes": 23129408,
+    "sha256": "f5e9107ad501430f2ce949b210d7ec38d33189b86d5d496f4b0193d145078dfd",
+    "files": [
+      "masters/Saltwick-Preview.mp4"
+    ]
+  },
+  "Saltwick-Clean-Preview.mp4": {
+    "bytes": 22905974,
+    "sha256": "31fa4706a5c2fca066b666824f1ecd3922ee9db627b6146b1b8806f8b735ffea",
+    "files": [
+      "masters/Saltwick-Clean-Preview.mp4"
+    ]
+  },
+  "Saltwick.mp4": {
+    "bytes": 77762807,
+    "sha256": "e3fe4c89b3c7a74d367d466c6d65582fbbe7a3da5fb19e3d9f6bf2d93bd8f78d",
+    "files": [
+      "masters/Saltwick.mp4.part01",
+      "masters/Saltwick.mp4.part02"
+    ]
+  },
+  "Saltwick-Clean.mp4": {
+    "bytes": 127883309,
+    "sha256": "6e3b97d7cdaa5cc92ea39e44ef4b65e601dfade0171ab8a75e72a951536fa265",
+    "files": [
+      "masters/Saltwick-Clean.mp4.part01",
+      "masters/Saltwick-Clean.mp4.part02",
+      "masters/Saltwick-Clean.mp4.part03",
+      "masters/Saltwick-Clean.mp4.part04"
+    ]
   }
 }
