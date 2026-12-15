@@ -6,6 +6,8 @@ An original comedy short, a 30-second earlier cut and the procedural illustratio
 
 ## Mulai di sini
 
+**Uji render ulang berhasil.** Kedua MP4 45 detik identik hingga setiap byte dengan master di lingkungan produksi. [Lihat hasil dan SHA-256](docs/VERIFICATION.md).
+
 - Untuk mengambil MP4 yang sama persis, jalankan `python studio.py restore` dari folder ini. Hasilnya ada di `restored/`. Skrip mengecek SHA-256 tanpa perlu menginstal library atau menghubungi layanan lain.
 - Untuk menggambar ulang 1.350 frame memakai kode, baca [panduan produksi](docs/PRODUCTION.md). Cek hasil dengan `python studio.py compare sky`.
 - Untuk meneruskan proyek dengan Opus, buka [instruksi model](CLAUDE.md) dan [prompt siap tempel](docs/PROMPT-ID.md). Gunakan master sebagai tolok ukur dan simpan hasil eksperimen secara terpisah.
