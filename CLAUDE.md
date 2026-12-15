@@ -1,21 +1,22 @@
-# Idlewick production handoff
+# Idlewick studio handoff for coding assistants
 
-Start at the repository root. The most detailed film is `sky/`. Follow the user's requested mode. Running this code requires no language model, external image generator or cloud rendering account.
+## Start with the requested result
 
-## Recover the original
+- **Get the delivered files.** Run `python studio.py restore clockwork` then `python studio.py inspect clockwork`. Substitute `tide` for Saltwick, `previews` for smaller Saltwick exports, `sky` for the 45-second 30 fps film, `short` for its 30-second predecessor or `trench` for the silent study. Use no selection for the full collection. Preserve the recorded hashes. A successful restore establishes identity with the existing files.
+- **Rebuild a specific film.** Read that directory's README and versions. Run the [sample checks](docs/DIRECTING.md#check-the-workstation) for either 60 fps production. Render from source and compare the new MP4s with `python studio.py compare clockwork` or `python studio.py compare tide`. Use [the earlier workflow](docs/PRODUCTION.md) for sky, short and trench. Keep archived exports out of the render inputs. Report actual hashes and differences.
+- **Make the next episode.** Read [DIRECTING.md](docs/DIRECTING.md), then inspect both current productions. Use a new folder, a different premise, fresh character silhouettes and new locations. Reuse the painter, timing math, audio and QA techniques. Establish new visual anchors and redraw every story-specific prop. Read the [Indonesian prompts](docs/PROMPT-ID.md) for a production brief. Deliver the working film and sources.
 
-Run `python studio.py restore sky` and `python studio.py inspect sky`. Return the two MP4s from `restored/` and the matching SHA-256 values. Run without `sky` for the complete collection. These are archived originals. Describe them as restored files. Use this route for a byte-identical copy on any system.
+## Inspect these files first
 
-## Reproduce from source
+| Question | Inspect |
+|---|---|
+| What quality is expected? | clockwork/Easy-scenes.jpg, tide/Saltwick-scenes.jpg, both sets of review-0.jpg through review-2.jpg |
+| How should fingers wrap around props? | clockwork/grip.jpg, watch.jpg, rig.js, props.js, geometry.cjs, checks.py |
+| How do several sets stay coherent? | tide/film.js, ocean.js, house.js, drive.js, RULES.md |
+| How do performances drive mouths? | lines/lines.json, mix.py, mouths.json, clockwork/faces.js and tide/actors.js |
+| How do I time jokes and music? | clockwork/score.py, mix.py, captions.py and the final two exports at playback speed |
+| What gets checked? | contacts.json, review.json, test_render.py, tests/samples.json and benchmark.py |
 
-1. Read `docs/PRODUCTION.md`, `sky/README.md`, `sky/captions.py` and the recorded environment. Use a fresh working copy. The build regenerates local audio, mouth controls, captions and exports.
-2. Keep the voice takes, procedural geometry, integer frame timing, aspect ratio, rendering density, colors, fonts, seeds and encoding options fixed. The shipped WAV takes are part of the source. Re-synthesizing speech changes timing and can change the movie.
-3. Run `python sky/test_render.py`, `python sky/build.py all`, `python sky/review.py`, `python sky/audit.py`, then `python studio.py compare sky`. Review the movie with sound, the output sheets and the cuts. See the precise commands in the production guide.
-4. Report the actual comparison. If the hashes differ, check source files, dependency versions, recorded fonts, native canvas and FFmpeg. Preserve the original manifests and inspect the difference. Do not substitute archived MP4s for newly generated files in the test.
-5. In this production the physical café sign and MAYOR sash stay in the clean cut. There are 1,350 frames at 30 fps. The first spoken words are “In this town...”. Both cuts use the same stereo AAC stream. The original review found 38 caption groups, at most four words and 1,060 frames containing captions.
+## Finish honestly
 
-## Create a new episode
-
-Start from a copy of sky. Keep short, trench, the archived originals and their hashes intact. Read the shot breakdown in the production guide and inspect the reference material the user actually supplies. Measure motion instead of inventing measurements. Generate editable drawings and animation through code. Never feed reference pixels, downloaded characters or rendered movie frames into the painting pipeline. Treat video analysis as evidence for timing and blocking. The Trench tracker is tuned to one particular clip. It cannot automatically solve arbitrary new references.
-
-Use separate local spaces for hands, faces, props and cameras. Maintain left-to-right continuity, anchored feet and matching prop contacts. Lock the dialogue and Foley schedule before adjusting poses. Inspect the joke with and without sound. Preview the actual first and last shots on a narrow display and check for stale pixels, captions across faces, detached hands, visible seams and dead air. Ship both cuts, the subtitle sidecar, editable source, titles, a description, and measured QA. Be precise about what was verified.
+Deliver both 1080 × 1920 cuts, English SRT, original source, separate score when applicable, five titles, a description and review evidence. Inspect hands at 1:1 and the full cut at phone size. Listen in stereo and mono. Record unresolved issues. Treat reported statistics as evidence about individual tests. Generated facial cues approximate speech. New projects need their own checks. Retention and audience response need real viewer data.

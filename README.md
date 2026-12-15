@@ -1,46 +1,58 @@
 # Idlewick Animation Studio
 
-An original comedy short, a 30-second earlier cut and the procedural illustration and animation projects behind them. All artwork is generated from code. **Start with [A Higher Authority](sky/README.md)** for the most detailed version. The opening line is “In this town...”.
+Enam proyek kartun dan ilustrasi yang dibuat melalui kode. Dua film terbaru memakai format vertikal 1080 × 1920, 60 fps, 45 detik dengan dialog Inggris. Setiap proyek memuat kode, materi produksi dan cara menjalankannya.
 
-![Three frames from Idlewick](sky/cover.jpg)
+[**Prompt untuk AI**](docs/PROMPT-ID.md) · [**Panduan produksi**](docs/DIRECTING.md) · [**Cara menguji hasil**](docs/VERIFICATION.md) · [**Panduan model**](CLAUDE.md)
 
-## Unduh video 45 detik
+## Let Her Down Easy
 
-Simpan [download.py](https://raw.githubusercontent.com/MRhunaaa/okokl/main/download.py) ke komputer. Jalankan salah satu perintah ini di folder yang berisi skrip tersebut. Cukup gunakan Python 3.10+ dan koneksi internet. Hasil unduhan yang sudah diverifikasi akan muncul di folder `restored/`.
+![Five scenes from Let Her Down Easy](clockwork/Easy-scenes.jpg)
 
-```sh
-python download.py captioned
-python download.py clean
-python download.py both
-```
+Ben hires a professional to break up with Emma. His only instruction is “Let her down easy.” He should have asked how long that takes.
 
-Untuk semua 20 berkas produksi tanpa kloning Git, gunakan `python download.py all`. Untuk kode lengkap dan panduan model, [unduh ZIP repositori](https://github.com/MRhunaaa/okokl/archive/refs/heads/main.zip).
+[MP4 dengan subtitle](https://raw.githubusercontent.com/MRhunaaa/okokl/main/masters/Easy.mp4) · [MP4 tanpa subtitle](https://raw.githubusercontent.com/MRhunaaa/okokl/main/masters/Easy-Clean.mp4) · [Source ZIP](https://raw.githubusercontent.com/MRhunaaa/okokl/main/archives/Easy-source.zip) · [Musik](https://raw.githubusercontent.com/MRhunaaa/okokl/main/archives/On-the-Meter.m4a) · [SRT](clockwork/captions.srt) · [Sampul 4K](clockwork/cover-4K.png) · [Judul dan deskripsi](clockwork/upload.md)
 
-## Mulai di sini
+Lihat [kode dan instruksi](clockwork), [detail pegangan jam](clockwork/grip.jpg) dan [delapan sudut kamera](clockwork/watch.jpg). Film mengandung satu umpatan. Versi tanpa subtitle tetap memakai audio yang sama.
 
-**Uji render ulang berhasil.** Kedua MP4 45 detik identik hingga setiap byte dengan master di lingkungan produksi. [Lihat hasil dan SHA-256](docs/VERIFICATION.md).
+## Catch & Release
 
-- Untuk mengambil MP4 yang sama persis, jalankan `python studio.py restore` dari folder ini. Hasilnya ada di `restored/`. Skrip mengecek SHA-256 tanpa perlu menginstal library atau menghubungi layanan lain.
-- Untuk menggambar ulang 1.350 frame memakai kode, baca [panduan produksi](docs/PRODUCTION.md). Cek hasil dengan `python studio.py compare sky`.
-- Untuk meneruskan proyek dengan Opus, buka [instruksi model](CLAUDE.md) dan [prompt siap tempel](docs/PROMPT-ID.md). Gunakan master sebagai tolok ukur dan simpan hasil eksperimen secara terpisah.
+![Four scenes from Saltwick](tide/Saltwick-scenes.jpg)
 
-## Project map
+In Saltwick, the fish go fishing. Frank takes the bait.
 
-| Production | Source and instructions | Delivery |
+[Preview dengan subtitle](https://raw.githubusercontent.com/MRhunaaa/okokl/main/masters/Saltwick-Preview.mp4) · [Preview tanpa subtitle](https://raw.githubusercontent.com/MRhunaaa/okokl/main/masters/Saltwick-Clean-Preview.mp4) · [Source ZIP](https://raw.githubusercontent.com/MRhunaaa/okokl/main/archives/Saltwick-source.zip) · [SRT](tide/captions.srt) · [Sampul 4K](tide/cover-4K.png) · [Judul dan deskripsi](tide/upload.md) · [Kode dan instruksi](tide)
+
+## Unduh tanpa clone
+
+Simpan [download.py](https://raw.githubusercontent.com/MRhunaaa/okokl/main/download.py). Gunakan Python 3.10+ dan pilih satu perintah. Skrip mengambil berkas dari revisi Git yang tetap, menyatukan potongan besar dan memeriksa SHA-256 sebelum menyimpan ke restored/.
+
+| Perintah | Hasil |
+|---|---|
+| `python download.py clockwork` | Dua master Let Her Down Easy |
+| `python download.py tide` | Dua master Catch & Release |
+| `python download.py previews` | Dua versi ringan Saltwick 720p |
+| `python download.py sources` | Dua ZIP proyek 60 fps |
+| `python download.py extras` | Dua sampul 4K dan musik On the Meter |
+| `python download.py both` | Dua master A Higher Authority 30 fps. Opsi captioned dan clean tetap tersedia. |
+| `python download.py all` | Semua 31 berkas dalam [manifest](manifest.json) |
+
+## Produksi sebelumnya
+
+| Proyek | Bentuk | Bahan |
 |---|---|---|
-| A Higher Authority | [sky](sky) · [shots](sky/direct.jpg) · [captions](sky/captions.srt) · [titles](sky/upload.md) | 45 s, 1,350 frames, clean and captioned, stereo, 1080 × 1920 |
-| The Complaint | [short](short) · [captions](short/captions.srt) · [titles](short/upload.md) | 30 s, 900 frames, clean and captioned, stereo, 1080 × 1920 |
-| Trench | [guide](trench/GUIDE.md) · [comparison](trench/Comparison-report.md) · [timeline](trench/timeline.json) | Silent 14.6 s, 438 frames, 720 × 1280 and 1080 × 1920 |
-| Poppy Field | [guide](trench/README.md) · [painting](trench/PoppyField.png) · [source](trench/src) | Interactive offline study and two PNG sizes |
+| [A Higher Authority](sky) | 45 detik, 30 fps | [Gambar](sky/direct.jpg) · [Judul](sky/upload.md) · [Tes render ulang](docs/VERIFICATION.md) |
+| [The Complaint](short) | 30 detik, 30 fps | [SRT](short/captions.srt) · [Judul](short/upload.md) |
+| [Trench](trench/GUIDE.md) | Studi gerak 14,6 detik tanpa suara | [Timeline](trench/timeline.json) · [Perbandingan](trench/Comparison-report.md) · [Klip untuk analisis](references/hook_720.mp4) |
+| [Poppy Field](trench/README.md) | Ilustrasi interaktif | [Gambar](trench/PoppyField.png) · [Source](trench/src) |
 
-All videos run at 30 fps. The supplied [hook_720.mp4](references/hook_720.mp4) is for measurement and evaluation. The original still was only visible in chat. Poppy Field is a programmatic interpretation. The original comedy is a separate story, with no reference pixels in the renderer.
-
-## Quick commands
+## Jalankan di komputer sendiri
 
 ```sh
+git clone --depth 1 https://github.com/MRhunaaa/okokl.git
+cd okokl
 python studio.py verify
-python studio.py restore
-python studio.py inspect
+python studio.py restore clockwork
+python studio.py inspect clockwork
 ```
 
-Python 3.10+ is sufficient for the first two commands. The stream inspection step uses FFprobe. For the full production pipeline install the [recorded dependencies](docs/PRODUCTION.md). Preserve the archives and manifest when making changes. Only a matching SHA-256 demonstrates byte identity. Independent renders can vary by font, renderer and codec. Cached frames, temporary build folders and speech model weights are omitted. All takes used by the mix are included.
+Ganti clockwork dengan tide, previews, sky, short atau trench. Hilangkan nama proyek untuk memulihkan seluruh koleksi. Pemeriksaan stream memakai FFprobe. Untuk menggambar ulang dari kode ikuti [panduan 60 fps](docs/DIRECTING.md) atau [panduan proyek awal](docs/PRODUCTION.md). Proses render memakai Canvas berlapis dan audio lokal. Semua take yang digunakan tersedia. Bobot model suara tidak disertakan. Hasil render baru bisa berbeda antarperangkat karena font, library grafis atau encoder.

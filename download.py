@@ -7,9 +7,9 @@ import json
 import tempfile
 import time
 
-REV = 'a555651524441c05dc6ed588a54c6c8c50b3dcdf'
+REV = '5e28efee6564367a8bdbbce725fb42d9bf1b637d'
 BASE = f'https://raw.githubusercontent.com/MRhunaaa/okokl/{REV}/'
-MANIFEST_SHA = '0fd26fa86a5e1f7ad4174cf43c1da12bbeeb8559ce00d5de8386b35eb1a8fa12'
+MANIFEST_SHA = '0dbeed05cdcf5991edca698535a8c39832af73cef4ee2e0692a4ce9b4e54e291'
 
 
 def get_manifest():
@@ -62,16 +62,27 @@ def fetch(target, entry):
     print('SHA-256 OK', target, entry['sha256'])
 
 
+GROUPS = {
+    'captioned': ['Idlewick-45-captioned.mp4'],
+    'clean': ['Idlewick-45-clean.mp4'],
+    'both': ['Idlewick-45-captioned.mp4', 'Idlewick-45-clean.mp4'],
+    'clockwork': ['Easy.mp4', 'Easy-Clean.mp4'],
+    'tide': ['Saltwick.mp4', 'Saltwick-Clean.mp4'],
+    'previews': ['Saltwick-Preview.mp4', 'Saltwick-Clean-Preview.mp4'],
+    'sources': ['Easy-source.zip', 'Saltwick-source.zip'],
+    'extras': ['Easy-4K.png', 'Saltwick-4K.png', 'On-the-Meter.m4a'],
+}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('selection', nargs='?', default='both',
-                        choices=['captioned', 'clean', 'both', 'all'])
+                        choices=[*GROUPS, 'all'])
     parser.add_argument('--output', type=Path, default=Path('restored'))
     args = parser.parse_args()
     entries = get_manifest()
     args.output.mkdir(exist_ok=True, parents=True)
-    cuts = ['captioned', 'clean'] if args.selection == 'both' else [args.selection]
-    names = entries if args.selection == 'all' else [f'Idlewick-45-{v}.mp4' for v in cuts]
+    names = entries if args.selection == 'all' else GROUPS[args.selection]
     for name in names:
         fetch(args.output / name, entries[name])
 

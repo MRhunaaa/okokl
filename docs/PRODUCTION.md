@@ -1,8 +1,10 @@
 # From a reference to a finished Short
 
+For the two 60 fps projects, start with [the new episode guide](DIRECTING.md). Sections 2–4 below cover the earlier films.
+
 ## 1. Recover and verify
 
-Run these commands at the repository root in a complete checkout. Git contains the media, including all parts of large files. There is no LFS server requirement. A normal checkout is roughly 590 MiB before Git history. Allow several additional gigabytes if running analysis or rendering.
+Run these commands at the repository root in a complete checkout. Git contains the media, including all parts of large files. There is no LFS server requirement. A normal checkout is roughly 1 GiB before Git history. Allow several additional gigabytes if running analysis or rendering.
 
 ```sh
 git clone --depth 1 https://github.com/MRhunaaa/okokl.git
@@ -12,7 +14,7 @@ python studio.py restore
 python studio.py inspect
 ```
 
-The first operation verifies all 20 deliverables against manifest.json. The second streams their parts in order, validates lengths and SHA-256, and atomically writes to restored/. It verifies any existing copy before reusing it. The last command checks eight movies including the reference using FFprobe. To get just the two 45-second MP4s use `python studio.py restore sky`. Use `short` or `trench` for other films. The manifest also preserves the source ZIPs, the 4K PNG set, reference analysis, frame sheets, earlier artwork and development proofs. Original temporary render caches and extracted frames are regenerable.
+The first operation verifies all 31 deliverables against manifest.json. The second streams their parts in order, validates lengths and SHA-256, and atomically writes to restored/. It verifies any existing copy before reusing it. The last command checks fourteen movies including the reference using FFprobe. Use `python studio.py restore clockwork` or `python studio.py restore tide` for the 60 fps films. For the earlier 45-second film use `python studio.py restore sky`. Use `short` or `trench` for other films. The manifest also preserves the source ZIPs, the 4K PNG set, reference analysis, frame sheets, earlier artwork and development proofs. Original temporary render caches and extracted frames are regenerable.
 
 ## 2. Rebuild on the recorded stack
 
@@ -58,7 +60,7 @@ The supplied silent clip defines four cuts at 38, 87, 154 and 215. The extractio
 
 ## 4. Direct an original film
 
-The clip above informed the drawing techniques. Idlewick has a separate script and soundtrack. Start the last production at sky/runner.cjs. It assembles the local engine modules, environment.js, cast.js, film.js, heavens.js and finish.js. The coordinates span 720 × 1280 with a 1.5× output density. Use a frame number divided by 30. Keep the procedural material seed fixed in object coordinates. The frame sheets in the archives are for inspection only.
+The clip above informed the drawing techniques. Idlewick has a separate script and soundtrack. Start the 30 fps production at sky/runner.cjs. It assembles the local engine modules, environment.js, cast.js, film.js, heavens.js and finish.js. The coordinates span 720 × 1280 with a 1.5× output density. Use a frame number divided by 30. Keep the procedural material seed fixed in object coordinates. The frame sheets in the archives are for inspection only.
 
 | Inclusive frames | Staging and joke |
 |---|---|

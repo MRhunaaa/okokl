@@ -1,3 +1,3 @@
-# Project guide
+# Idlewick studio
 
-Use [CLAUDE.md](CLAUDE.md) as the shared handoff for any coding model, including Codex. The latest production is in sky/. Full pipeline, scene cues and verified recovery commands are in [docs/PRODUCTION.md](docs/PRODUCTION.md). Use a separate working copy when changing the film.
+Read [CLAUDE.md](CLAUDE.md) for the shared workflow. The current delivery standard is 45 s at 60 fps. Use [the directing guide](docs/DIRECTING.md) for a new story. Inspect the source and review sheets in clockwork/ and tide/ before blocking. Keep archived projects intact. Work in a new directory for new episodes. Use reference frames for measurement and review only. Avoid mixing horror projects with these comedies.

@@ -6,6 +6,9 @@ ROOT = Path(__file__).resolve().parent
 ITEMS = json.loads((ROOT/'manifest.json').read_text(encoding='utf-8'))
 OUT = ROOT/'restored'
 MOVIES = {
+    'clockwork': {f:f for f in ('Easy.mp4','Easy-Clean.mp4')},
+    'tide': {f:f for f in ('Saltwick.mp4','Saltwick-Clean.mp4')},
+    'previews': {f:f for f in ('Saltwick-Preview.mp4','Saltwick-Clean-Preview.mp4')},
     'sky': {'Idlewick-45-'+m+'.mp4':m+'.mp4' for m in ('captioned','clean')},
     'short': {'Idlewick-30-'+m+'.mp4':m+'.mp4' for m in ('captioned','clean')},
     'trench': {'Trench-'+m+'.mp4':m+'.mp4' for m in ('Comparison','Clean','Clean-1080')},
@@ -52,16 +55,17 @@ def inspect(name):
     streams=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-of','json',p]))['streams']
     video=next(x for x in streams if x['codec_type']=='video')
     audio=[x for x in streams if x['codec_type']=='audio']
-    comedy=name.startswith('Idlewick')
-    n=1350 if name.startswith('Idlewick-45') else 900 if comedy else 438
-    width=1080 if comedy or '1080' in name else 720
+    fps=60 if name.startswith(('Easy','Saltwick')) else 30
+    comedy=fps==60 or name.startswith('Idlewick')
+    n=2700 if fps==60 else 1350 if name.startswith('Idlewick-45') else 900 if comedy else 438
+    width=720 if name.endswith('-Preview.mp4') else 1080 if comedy or '1080' in name else 720
     if not (video['codec_name']=='h264' and video['width']==width and video['height']==width*16//9
-            and int(video['nb_frames'])==n and video['avg_frame_rate']=='30/1'
-            and abs(float(video['duration'])-n/30)<.001 and len(audio)==int(comedy)):
+            and int(video['nb_frames'])==n and video['avg_frame_rate']==f'{fps}/1'
+            and abs(float(video['duration'])-n/fps)<.001 and len(audio)==int(comedy)):
         raise ValueError(f'Unexpected stream format: {name}')
-    if comedy and not (audio[0]['codec_name']=='aac' and audio[0]['channels']==2 and abs(float(audio[0]['duration'])-n/30)<.001):
+    if comedy and not (audio[0]['codec_name']=='aac' and audio[0]['channels']==2 and abs(float(audio[0]['duration'])-n/fps)<.001):
         raise ValueError(f'Unexpected soundtrack: {name}')
-    print(n,'frames,',n/30,'seconds,',width,'px,',len(audio),'audio stream(s)')
+    print(n,'frames,',n/fps,'seconds,',width,'px,',len(audio),'audio stream(s)')
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
@@ -72,6 +76,8 @@ def main():
     if args.action=='compare':
         for project,files in MOVIES.items():
             if args.selection in ('all',project):
+                if args.selection=='all' and project=='previews':continue
+                if project=='previews':project='tide'
                 for original,output in files.items():
                     check(original,[ROOT/project/output])
     else:
